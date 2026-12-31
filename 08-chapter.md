@@ -392,6 +392,10 @@ Ustanovenie obsahuje katalóg správnych deliktov, ktorých sa môže dopustiť 
 
 Ustanovenie je zrkadlovým obrazom § 41 pre fyzické osoby, ktoré nie sú oprávnené na podnikanie — postihuje v podstate rovnaký okruh najzávažnejšieho protiprávneho konania (predaj neoznačeného tovaru, falšovanie kontrolnej známky, nepreukázanie pôvodu tabakových výrobkov, tabakovej suroviny alebo bezdymového tabakového výrobku), doplnený o osobitnú skutkovú podstatu použitia tabakových výrobkov oslobodených od dane (podľa § 7 písm. f), § 8 ods. 2, § 19aa ods. 40 alebo § 19ab ods. 43) na iný než určený účel, čo sa u fyzických osôb typicky týka napríklad zneužitia výrobkov oslobodených pre osobnú spotrebu na komerčný predaj (odsek 1). Odsek 2 stanovuje jednotnú sadzbu pokuty od 50 eur do 50 000 eur bez ďalšej diferenciácie podľa jednotlivých skutkových podstát (na rozdiel od odstupňovaných sadzieb pri správnych deliktoch podľa § 41). Odsek 3 opäť ukladá zohľadniť závažnosť, dĺžku trvania a následky. Odseky 4 a 5 kopírujú úpravu zaistenia a povinnej likvidácie tovaru z § 41. Odsek 6 umožňuje prejednanie priestupku v blokovom konaní do výšky 500 eur a subsidiárne odkazuje na všeobecný priestupkový predpis, čo zodpovedá bežnej štruktúre priestupkových skutkových podstát v osobitných zákonoch. Odsek 7 preberá rovnaký liberačný dôvod ako § 41 ods. 7 pre prípad kontrolných známok vydaných podľa osobitného postupu § 9b ods. 7.
 
+**Pôvod tabaku a zákonnosť zaistenia.** V konaní o priestupku podľa vtedajšieho ods. 1 písm. c) súd skúmal, kto zaistil tabak, ktorého pôvod alebo spôsob nadobudnutia žalobca nevedel preukázať. Polícia privolala colníkov a podľa zápisnice práve oni vykonali prehliadku a zaistenie na základe § 22 ods. 1 zákona č. 652/2004 Z. z. Súd preto odmietol záver o nepoužiteľnosti dôkazu odvodený z postupu polície a vec vrátil krajskému súdu.
+
+*NS SR, rozsudok zo dňa 11. 6. 2019, [6Asan/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=130703), ECLI:SK:NSSR:2019:8016200834.1.*
+
 #### Spoločné, prechodné a záverečné ustanovenia
 
 ### § 42
